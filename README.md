@@ -1,4 +1,4 @@
-Prometheus Installer for Linux
+#**Prometheus Installer for Linux**
 This repository provides a lightweight Bash script that installs Prometheus on Linux, configures a dedicated system user, sets up directories and permissions, and registers Prometheus as a systemd service that starts automatically on boot.
 
 Features
