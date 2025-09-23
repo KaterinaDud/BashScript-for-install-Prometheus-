@@ -34,7 +34,7 @@ Reloads systemd, starts the service, and verifies status.
 
 
 
-Common commands
+Common commands all
 Reload units after changes: sudo systemctl daemon-reload.
 
 Enable on boot: sudo systemctl enable prometheus.
